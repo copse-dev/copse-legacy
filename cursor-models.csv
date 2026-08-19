@@ -1,0 +1,81 @@
+display_name,model_id,id_status,provider,pool,input_per_mtok_usd,cache_write_per_mtok_usd,cache_read_per_mtok_usd,output_per_mtok_usd,hidden_by_default,notes,source
+Auto Cost,auto-smart,confirmed,Cursor,Auto,1.25,1.25,0.25,6,false,"Cursor Router optimize_for=cost; flat rate regardless of routed model",https://cursor.com/docs/models-and-pricing
+Auto Balance,auto-smart,confirmed,Cursor,Auto,,,,,false,"Cursor Router optimize_for=balance; billed at routed model API rates",https://cursor.com/docs/models-and-pricing
+Auto Intelligence,auto-smart,confirmed,Cursor,Auto,,,,,false,"Cursor Router optimize_for=intelligence; billed at routed model API rates",https://cursor.com/docs/models-and-pricing
+Grok 4.6,grok-4.6,inferred,Cursor,Cursor Models,2,,0.5,6,false,"Jointly trained by Cursor and SpaceXAI; 50% launch discount for one week starting August 12 2026",https://cursor.com/docs/models-and-pricing
+Grok 4.6 (Fast),grok-4.6-fast,inferred,Cursor,Cursor Models,4,,1,12,false,"Jointly trained by Cursor and SpaceXAI; 50% launch discount for one week starting August 12 2026",https://cursor.com/docs/models-and-pricing
+Grok 4.5,grok-4.5,inferred,Cursor,Cursor Models,2,,0.5,6,false,"Jointly trained by Cursor and SpaceXAI",https://cursor.com/docs/models-and-pricing
+Grok 4.5 (Fast),grok-4.5-fast,inferred,Cursor,Cursor Models,4,,1,12,false,"Jointly trained by Cursor and SpaceXAI",https://cursor.com/docs/models-and-pricing
+Composer 2.5,composer-2.5,confirmed,Cursor,Cursor Models,0.5,,0.2,2.5,false,,https://cursor.com/docs/models-and-pricing
+Composer 2.5 (Fast),composer-2.5-fast,confirmed,Cursor,Cursor Models,3,,0.5,15,false,,https://cursor.com/docs/models-and-pricing
+Claude 4 Sonnet,claude-4-sonnet,inferred,Anthropic,Other Models,3,3.75,0.3,15,true,"Thinking variant counts as 2 requests in legacy pricing",https://cursor.com/docs/models-and-pricing
+Claude 4 Sonnet 1M,claude-4-sonnet-1m,inferred,Anthropic,Other Models,6,7.5,0.6,22.5,true,"Thinking variant counts as 2 requests in legacy pricing; 2x cost when input exceeds 200k tokens",https://cursor.com/docs/models-and-pricing
+Claude 4.5 Haiku,claude-4.5-haiku,inferred,Anthropic,Other Models,1,1.25,0.1,5,true,"Bedrock/Vertex regional endpoints +10% surcharge; Cache writes 1.25x reads 0.1x",https://cursor.com/docs/models-and-pricing
+Claude 4.5 Opus,claude-4.5-opus,inferred,Anthropic,Other Models,5,6.25,0.5,25,true,"Requires Max Mode on legacy request-based plans",https://cursor.com/docs/models-and-pricing
+Claude 4.5 Sonnet,claude-4.5-sonnet,inferred,Anthropic,Other Models,3,3.75,0.3,15,true,"Requires Max Mode on legacy request-based plans; up to 1M tokens extended context",https://cursor.com/docs/models-and-pricing
+Claude 4.6 Opus,claude-4.6-opus,inferred,Anthropic,Other Models,5,6.25,0.5,25,true,"Requires Max Mode on legacy request-based plans; up to 1M tokens extended context",https://cursor.com/docs/models-and-pricing
+Claude 4.6 Sonnet,claude-4.6-sonnet,inferred,Anthropic,Other Models,3,3.75,0.3,15,true,"Requires Max Mode on legacy request-based plans; up to 1M tokens extended context",https://cursor.com/docs/models-and-pricing
+Claude 4.7 Opus,claude-4.7-opus,inferred,Anthropic,Other Models,5,6.25,0.5,25,true,"Requires Max Mode on legacy request-based plans; up to 1M tokens extended context",https://cursor.com/docs/models-and-pricing
+Claude Fable 5,claude-fable-5,inferred,Anthropic,Other Models,10,12.5,1,50,false,"Requires data retention approval for Enterprise/Teams/Privacy Mode; ~2x Claude Opus 5; Requires Max Mode on legacy plans",https://cursor.com/docs/models-and-pricing
+Claude Opus 4.7 (fast mode),claude-opus-4-7-fast,inferred,Anthropic,Other Models,30,37.5,3,150,true,"Limited research preview; Requires Max Mode on legacy plans; up to 1M tokens extended context",https://cursor.com/docs/models-and-pricing
+Claude Opus 4.8,claude-opus-4-8,inferred,Anthropic,Other Models,5,6.25,0.5,25,true,"Requires Max Mode on legacy plans; up to 1M tokens extended context",https://cursor.com/docs/models-and-pricing
+Claude Opus 4.8 (Fast),claude-opus-4-8-fast,confirmed,Anthropic,Other Models,,,,,true,"Fast mode requires Max Mode on legacy plans; 3x lower per-token pricing than Opus 4.7 fast mode",https://cursor.com/docs/models-and-pricing
+Claude Opus 5,claude-opus-5,inferred,Anthropic,Other Models,5,6.25,0.5,25,false,"Requires Max Mode on legacy plans; up to 1M tokens extended context",https://cursor.com/docs/models-and-pricing
+Claude Opus 5 (Fast),claude-opus-5-fast,confirmed,Anthropic,Other Models,,,,,false,"Fast mode requires Max Mode on legacy request-based plans",https://cursor.com/docs/models-and-pricing
+Claude Sonnet 5,claude-sonnet-5,inferred,Anthropic,Other Models,2,2.5,0.2,10,false,"Requires Max Mode on legacy plans; up to 1M tokens extended context; updated tokenizer",https://cursor.com/docs/models-and-pricing
+Gemini 2.5 Flash,gemini-2.5-flash,inferred,Google,Other Models,0.3,,0.03,2.5,true,,https://cursor.com/docs/models-and-pricing
+Gemini 3 Flash,gemini-3-flash,inferred,Google,Other Models,0.5,,0.05,3,true,,https://cursor.com/docs/models-and-pricing
+Gemini 3 Pro,gemini-3-pro,inferred,Google,Other Models,2,,0.2,12,true,,https://cursor.com/docs/models-and-pricing
+Gemini 3 Pro Image Preview,gemini-3-pro-image-preview,inferred,Google,Other Models,2,,0.2,12,true,"Native image generation; image output $120/1M tokens; preview model",https://cursor.com/docs/models-and-pricing
+Gemini 3.1 Pro,gemini-3.1-pro,inferred,Google,Other Models,2,,0.2,12,false,,https://cursor.com/docs/models-and-pricing
+Gemini 3.5 Flash,gemini-3.5-flash,inferred,Google,Other Models,1.5,,0.15,9,true,,https://cursor.com/docs/models-and-pricing
+Gemini 3.6 Flash,gemini-3.6-flash,inferred,Google,Other Models,1.5,,0.15,7.5,true,,https://cursor.com/docs/models-and-pricing
+Gemini 3.7 Flash,gemini-3.7-flash,inferred,Google,Other Models,0.75,,0.075,3.5,false,,https://cursor.com/docs/models-and-pricing
+GLM 5.2,glm-5.2,inferred,Z.ai,Other Models,1.4,,0.26,4.4,true,,https://cursor.com/docs/models-and-pricing
+GPT-5,gpt-5,inferred,OpenAI,Other Models,1.25,,0.125,10,true,"Agentic and reasoning; reasoning effort variant gpt-5-high",https://cursor.com/docs/models-and-pricing
+GPT-5 (High),gpt-5-high,confirmed,OpenAI,Other Models,,,,,true,"Reasoning effort variant of GPT-5",https://cursor.com/docs/models-and-pricing
+GPT-5 Fast,gpt-5-fast,inferred,OpenAI,Other Models,2.5,,0.25,20,true,"2x price; variants gpt-5-high-fast gpt-5-low-fast",https://cursor.com/docs/models-and-pricing
+GPT-5 Fast (High),gpt-5-high-fast,confirmed,OpenAI,Other Models,,,,,true,"Reasoning effort + fast variant of GPT-5",https://cursor.com/docs/models-and-pricing
+GPT-5 Fast (Low),gpt-5-low-fast,confirmed,OpenAI,Other Models,,,,,true,"Low reasoning effort + fast variant of GPT-5",https://cursor.com/docs/models-and-pricing
+GPT-5 Mini,gpt-5-mini,inferred,OpenAI,Other Models,0.25,,0.025,2,true,,https://cursor.com/docs/models-and-pricing
+GPT-5-Codex,gpt-5-codex,inferred,OpenAI,Other Models,1.25,,0.125,10,true,"Agentic and reasoning capabilities",https://cursor.com/docs/models-and-pricing
+GPT-5.1 Codex,gpt-5.1-codex,inferred,OpenAI,Other Models,1.25,,0.125,10,true,"Agentic and reasoning capabilities",https://cursor.com/docs/models-and-pricing
+GPT-5.1 Codex Max,gpt-5.1-codex-max,inferred,OpenAI,Other Models,1.25,,0.125,10,true,,https://cursor.com/docs/models-and-pricing
+GPT-5.1 Codex Mini,gpt-5.1-codex-mini,inferred,OpenAI,Other Models,0.25,,0.025,2,true,"4x rate limits vs GPT-5.1 Codex",https://cursor.com/docs/models-and-pricing
+GPT-5.2,gpt-5.2,inferred,OpenAI,Other Models,1.75,,0.175,14,true,"Agentic and reasoning; variant gpt-5.2-high",https://cursor.com/docs/models-and-pricing
+GPT-5.2 (High),gpt-5.2-high,confirmed,OpenAI,Other Models,,,,,true,"Reasoning effort variant of GPT-5.2",https://cursor.com/docs/models-and-pricing
+GPT-5.2 Codex,gpt-5.2-codex,inferred,OpenAI,Other Models,1.75,,0.175,14,true,"Agentic and reasoning capabilities",https://cursor.com/docs/models-and-pricing
+GPT-5.3 Codex,gpt-5.3-codex,inferred,OpenAI,Other Models,1.75,,0.175,14,true,"Requires Max Mode on legacy plans; variant gpt-5.3-codex-high",https://cursor.com/docs/models-and-pricing
+GPT-5.3 Codex (High),gpt-5.3-codex-high,confirmed,OpenAI,Other Models,,,,,true,"Reasoning effort variant of GPT-5.3 Codex",https://cursor.com/docs/models-and-pricing
+GPT-5.4,gpt-5.4,inferred,OpenAI,Other Models,2.5,,0.25,15,true,"Requires Max Mode on legacy plans; 90% cache discount; Fast 15% faster 2x pricing; long context 1M @ 2x input",https://cursor.com/docs/models-and-pricing
+GPT-5.4 Fast,gpt-5.4-fast,inferred,OpenAI,Other Models,,,,,true,"Fast mode of GPT-5.4; 2x pricing",https://cursor.com/docs/models-and-pricing
+GPT-5.4 Mini,gpt-5.4-mini,inferred,OpenAI,Other Models,0.75,,0.075,4.5,true,"90% discount on cached input tokens",https://cursor.com/docs/models-and-pricing
+GPT-5.4 Nano,gpt-5.4-nano,inferred,OpenAI,Other Models,0.2,,0.02,1.25,true,"Smallest GPT-5.4 variant; 90% cache discount",https://cursor.com/docs/models-and-pricing
+GPT-5.5,gpt-5.5,inferred,OpenAI,Other Models,5,,0.5,30,true,"Requires Max Mode on legacy plans; Fast mode at higher rates; long context 1M @ 2x input",https://cursor.com/docs/models-and-pricing
+GPT-5.5 Fast,gpt-5.5-fast,inferred,OpenAI,Other Models,,,,,true,"Fast mode of GPT-5.5",https://cursor.com/docs/models-and-pricing
+GPT-5.6 Luna,gpt-5.6-luna,confirmed,OpenAI,Other Models,0.2,0.25,0.02,1.2,false,"Smallest GPT-5.6 variant; cache writes billed at 1.25x uncached input",https://cursor.com/docs/models-and-pricing
+GPT-5.6 Luna (Fast),gpt-5.6-luna-fast,confirmed,OpenAI,Other Models,,,,,false,"Fast mode at 2x pricing",https://cursor.com/docs/models-and-pricing
+GPT-5.6 Sol,gpt-5.6-sol,confirmed,OpenAI,Other Models,5,6.25,0.5,30,false,"Requires Max Mode on legacy plans; long context 1M @ 2x input; cache writes 1.25x",https://cursor.com/docs/models-and-pricing
+GPT-5.6 Sol (Fast),gpt-5.6-sol-fast,confirmed,OpenAI,Other Models,,,,,false,"Fast mode at 2x pricing",https://cursor.com/docs/models-and-pricing
+GPT-5.6 Terra,gpt-5.6-terra,confirmed,OpenAI,Other Models,2,2.5,0.2,12,false,"Mid-tier GPT-5.6; cache writes billed at 1.25x uncached input",https://cursor.com/docs/models-and-pricing
+GPT-5.6 Terra (Fast),gpt-5.6-terra-fast,confirmed,OpenAI,Other Models,,,,,false,"Fast mode at 2x pricing",https://cursor.com/docs/models-and-pricing
+Kimi K2.7 Code,kimi-k2.7-code,inferred,Moonshot,Other Models,0.95,,0.19,4,true,,https://cursor.com/docs/models-and-pricing
+Kimi K3,kimi-k3,inferred,Moonshot,Other Models,3,,0.3,15,true,"Requires Max Mode on legacy plans; up to 1M tokens; no separate cache-write fee",https://cursor.com/docs/models-and-pricing
+inherit (subagent),inherit,confirmed,Cursor,Subagent,,,,,false,"Uses parent agent model; default for custom subagents",https://cursor.com/docs/subagents
+Cloud Agent: Claude Fable 5 Thinking High,claude-fable-5-thinking-high,confirmed,Anthropic,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Claude Fable 5 Thinking XHigh,claude-fable-5-thinking-xhigh,confirmed,Anthropic,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Claude Opus 5 Thinking High,claude-opus-5-thinking-high,confirmed,Anthropic,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Claude Opus 5 Thinking High Fast,claude-opus-5-thinking-high-fast,confirmed,Anthropic,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Claude Sonnet 5 Thinking High,claude-sonnet-5-thinking-high,confirmed,Anthropic,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Claude Sonnet 5 Thinking XHigh,claude-sonnet-5-thinking-xhigh,confirmed,Anthropic,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Composer 2.5,composer-2.5,confirmed,Cursor,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Composer 2.5 Fast,composer-2.5-fast,confirmed,Cursor,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Grok 4.5 High,cursor-grok-4.5-high,confirmed,Cursor,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Grok 4.5 High Fast,cursor-grok-4.5-high-fast,confirmed,Cursor,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment; this run",cloud-agent-task-slugs
+Cloud Agent: Grok 4.6 High Fast,cursor-grok-4.6-high-fast,confirmed,Cursor,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: Gemini 3.7 Flash High,gemini-3.7-flash-high,confirmed,Google,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: GPT-5.6 Luna High,gpt-5.6-luna-high,confirmed,OpenAI,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: GPT-5.6 Sol High,gpt-5.6-sol-high,confirmed,OpenAI,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: GPT-5.6 Sol High Fast,gpt-5.6-sol-high-fast,confirmed,OpenAI,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: GPT-5.6 Sol XHigh,gpt-5.6-sol-xhigh,confirmed,OpenAI,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
+Cloud Agent: GPT-5.6 Sol XHigh Fast,gpt-5.6-sol-xhigh-fast,confirmed,OpenAI,Cloud Agent Task,,,,,false,"Task/subagent slug available in this Cloud Agent environment",cloud-agent-task-slugs
