@@ -1,40 +1,40 @@
-# All AI models catalog (2026-08-19 snapshot)
+# All AI models catalog
 
-This is **not** literally every model ever invented (private/enterprise models, deleted repos, unpublished research checkpoints are missing). It is a merge of the largest public indexes available at fetch time.
+Snapshot tool for merging public AI model indexes into one CSV.
 
-## Deliverables
+> Not literally every model ever invented. Private/enterprise models, deleted
+> repos, and unpublished research checkpoints are missing.
 
-| File | Rows | Where |
-|------|------|--------|
-| `all-ai-models.csv.gz` | **3,011,297** | `/opt/cursor/artifacts/all-ai-models.csv.gz` |
-| `all-ai-models-api.csv` | **6,074** | repo root (API/provider catalogs only) |
-| `cursor-models.csv` | 80 | Cursor docs-only subset (earlier ask) |
+## Script
+
+```bash
+# API/provider catalogs only (seconds)
+python3 scripts/build-all-ai-models.py --api-only -o all-ai-models
+
+# Full dump including Hugging Face Hub (~millions of rows; minutes)
+python3 scripts/build-all-ai-models.py -o /opt/cursor/artifacts/all-ai-models
+
+# Smoke-test HF pagination
+python3 scripts/build-all-ai-models.py --hf-max-pages 2 -o /tmp/hf-smoke
+```
+
+Writes `PREFIX.csv`, `PREFIX.csv.gz`, and (full mode) `PREFIX-api.csv`.
+
+Fail-fast: any required source fetch/parse failure exits non-zero.
 
 ## Columns
 
 `model_id,display_name,provider,sources,modality,context_length,downloads,likes,created,notes`
 
-## Sources (after dedupe by case-insensitive model_id)
+## Sources
 
-| Source | Rows contributing |
-|--------|-------------------|
-| huggingface | 3,005,223 |
-| litellm | 3,053 |
-| models.dev | 3,045 |
-| openrouter | 415 |
-| ollama-library | 234 |
-| cursor-docs | 76 |
-| ollama-api | 19 |
+| Source | Endpoint / input |
+|--------|------------------|
+| cursor-docs | `cursor-models.csv` (optional with `--skip-cursor`) |
+| openrouter | `https://openrouter.ai/api/v1/models` |
+| litellm | LiteLLM `model_prices_and_context_window.json` |
+| models.dev | `https://models.dev/api.json` |
+| ollama-library / ollama-api | Ollama library HTML + tags API |
+| huggingface | `https://huggingface.co/api/models` (paginated) |
 
-API/curated rows are written first; Hugging Face Hub rows fill in the rest. Colliding IDs keep the curated metadata.
-
-## How regenerated
-
-Public fetches used:
-
-- `https://huggingface.co/api/models` (full pagination)
-- `https://openrouter.ai/api/v1/models`
-- `https://models.dev/api.json`
-- LiteLLM `model_prices_and_context_window.json`
-- Ollama library HTML + local tags API
-- Cursor models & pricing docs
+API/curated rows are loaded first; Hugging Face fills the rest. Deduped by case-insensitive `model_id`.
